@@ -1,4 +1,4 @@
-# Text Translator
+# Text Translator for Brahmi Script using API keys
 
 A web-based multilingual text translator with special support for Brahmi script conversion. This application provides real-time translation between 60+ languages using Google Translate API, with additional features for text-to-speech and image editing.
 
