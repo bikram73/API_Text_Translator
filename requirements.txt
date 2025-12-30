@@ -1,0 +1,33 @@
+# Web-based Text Translator Project Requirements
+
+## Frontend Dependencies (via CDN)
+# Google Fonts - Cinzel font family
+# Ionicons - Icon library for UI elements
+# Pintura.js - Image editing functionality
+
+## Browser APIs Used
+# Google Translate API (via fetch requests)
+# Web Speech API (for text-to-speech functionality)
+# Clipboard API (for copy/paste operations)
+# File API (for potential file upload features)
+
+## Development Dependencies
+# Live Server or similar local development server
+# Modern web browser with ES6+ support
+
+## Optional Development Tools
+# VS Code or preferred code editor
+# Browser Developer Tools for debugging
+# Git for version control
+
+## System Requirements
+# Modern web browser (Chrome, Firefox, Safari, Edge)
+# Internet connection (for Google Translate API)
+# Microphone access (optional, for speech features)
+# Clipboard access permissions
+
+## Notes
+# This is a client-side web application
+# No backend server or database required
+# All dependencies loaded via CDN
+# Uses Google Translate's free API endpoint
